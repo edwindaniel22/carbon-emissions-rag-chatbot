@@ -1,5 +1,6 @@
 import { Building2, Truck, Plane, BarChart3, TrendingDown, Award, Gift, Settings, HelpCircle, LayoutDashboard, ClipboardList, Leaf } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
+import impactaLogo from "@/assets/impacta-logo.png";
 
 const navigationItems = [
   {
@@ -36,10 +37,7 @@ export function DashboardSidebar() {
       {/* Logo */}
       <div className="p-6 border-b border-sidebar-border">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
-            <Leaf className="w-5 h-5 text-primary-foreground" />
-          </div>
-          <span className="font-semibold text-lg text-sidebar-primary">Impacta</span>
+          <img src={impactaLogo} alt="Impacta" className="h-8" />
         </div>
       </div>
 
