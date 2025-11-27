@@ -28,6 +28,15 @@ export function DashboardHeader() {
         <Button variant="ghost" size="icon">
           <Plus className="w-4 h-4" />
         </Button>
+        <div className="flex items-center gap-2 ml-2">
+          <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
+            <span className="text-xs font-semibold text-primary-foreground">D</span>
+          </div>
+          <div className="text-sm">
+            <div className="font-medium">D</div>
+            <div className="text-xs text-muted-foreground">Empresa</div>
+          </div>
+        </div>
       </div>
     </header>
   );
