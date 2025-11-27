@@ -1,0 +1,13 @@
+{
+  "dashboard": "Dashboard",
+  "search": "Search",
+  "company": "Company",
+  "filter": "Filter",
+  "export": "Export",
+  "carbonAnalysis": "CARBON EMISSIONS ANALYSIS",
+  "sort": "Sort",
+  "chatbot": "ESG Copilot",
+  "chatbotDesc": "Ask questions about ESG regulations",
+  "alerts": "Actionable Alerts",
+  "alertsDesc": "Real-time warnings on key metrics"
+}
