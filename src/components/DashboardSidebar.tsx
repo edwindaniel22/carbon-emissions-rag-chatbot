@@ -36,8 +36,8 @@ export function DashboardSidebar() {
     <aside className="w-64 bg-sidebar border-r border-sidebar-border flex flex-col">
       {/* Logo */}
       <div className="p-6 border-b border-sidebar-border">
-        <div className="flex items-center gap-2">
-          <img src={impactaLogo} alt="Impacta" className="h-8" />
+        <div className="flex items-center justify-center">
+          <img src={impactaLogo} alt="Impacta" className="h-12 w-12" />
         </div>
       </div>
 
