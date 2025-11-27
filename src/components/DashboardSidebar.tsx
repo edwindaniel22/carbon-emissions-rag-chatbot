@@ -1,4 +1,4 @@
-import { Building2, Truck, Plane, BarChart3, TrendingDown, Award, Gift, Settings, HelpCircle, LayoutDashboard, ClipboardList, Leaf, Bot } from "lucide-react";
+import { Building2, Truck, Plane, BarChart3, TrendingDown, Award, Gift, Settings, HelpCircle, LayoutDashboard, ClipboardList, Leaf, Bot, HardHat, Trash2, Droplets, Lightbulb } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
 import impactaLogo from "@/assets/impacta-logo.png";
 
@@ -18,6 +18,10 @@ const navigationItems = [
     items: [
       { icon: Building2, label: "Edificios", to: "/buildings" },
       { icon: Truck, label: "Logística", to: "/logistics" },
+      { icon: HardHat, label: "Obras Públicas", to: "/public-works" },
+      { icon: Trash2, label: "Gestión de Residuos", to: "/waste-management" },
+      { icon: Droplets, label: "Consumo de Agua", to: "/water-consumption" },
+      { icon: Lightbulb, label: "Alumbrado Público", to: "/public-lighting" },
       { icon: Plane, label: "Viajes", to: "/trips" },
       { icon: BarChart3, label: "Métricas Personalizadas", to: "/metrics" },
     ],
