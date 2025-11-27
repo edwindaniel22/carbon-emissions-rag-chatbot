@@ -7,7 +7,7 @@ const navigationItems = [
     section: "RESUMEN",
     items: [
       { icon: LayoutDashboard, label: "Panel de Control", to: "/" },
-      { icon: Bot, label: "ESG Compliance AI Copilot", to: "/esg-copilot" },
+      { icon: Bot, label: "Copiloto Regulatorio IA", to: "/esg-copilot" },
       { icon: ClipboardList, label: "Tareas", to: "/tasks" },
       { icon: Settings, label: "Configuración", to: "/settings" },
       { icon: HelpCircle, label: "Ayuda", to: "/help", badge: "8" },
