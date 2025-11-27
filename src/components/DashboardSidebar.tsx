@@ -16,7 +16,7 @@ const navigationItems = [
   {
     section: "DATOS",
     items: [
-      { icon: Building2, label: "Edificios", to: "/buildings" },
+      { icon: Building2, label: "Edificios", to: "/edificios" },
       { icon: Truck, label: "Logística", to: "/logistics" },
       { icon: HardHat, label: "Obras Públicas", to: "/public-works" },
       { icon: Trash2, label: "Gestión de Residuos", to: "/waste-management" },
