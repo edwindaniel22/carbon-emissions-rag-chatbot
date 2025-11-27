@@ -1,0 +1,4 @@
+project_id = "gtopeatpzkcwjmwttptz"
+
+[functions.esg-chat]
+verify_jwt = false
