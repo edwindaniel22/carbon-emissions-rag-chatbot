@@ -1,4 +1,4 @@
-import { Building2, Truck, Plane, BarChart3, TrendingDown, Award, Gift, Settings, HelpCircle, LayoutDashboard, ClipboardList, Leaf } from "lucide-react";
+import { Building2, Truck, Plane, BarChart3, TrendingDown, Award, Gift, Settings, HelpCircle, LayoutDashboard, ClipboardList, Leaf, Bot } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
 import impactaLogo from "@/assets/impacta-logo.png";
 
@@ -7,6 +7,7 @@ const navigationItems = [
     section: "RESUMEN",
     items: [
       { icon: LayoutDashboard, label: "Panel de Control", to: "/" },
+      { icon: Bot, label: "ESG Compliance AI Copilot", to: "/esg-copilot" },
       { icon: ClipboardList, label: "Tareas", to: "/tasks" },
       { icon: Settings, label: "Configuración", to: "/settings" },
       { icon: HelpCircle, label: "Ayuda", to: "/help", badge: "8" },
