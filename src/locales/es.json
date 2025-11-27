@@ -1,0 +1,13 @@
+{
+  "dashboard": "Panel de Control",
+  "search": "Buscar",
+  "company": "Empresa",
+  "filter": "Filtrar",
+  "export": "Exportar",
+  "carbonAnalysis": "ANÁLISIS DE EMISIONES DE CARBONO",
+  "sort": "Ordenar",
+  "chatbot": "ESG Copilot",
+  "chatbotDesc": "Haz preguntas sobre regulaciones ESG",
+  "alerts": "Alertas Accionables",
+  "alertsDesc": "Avisos en tiempo real sobre métricas clave"
+}
