@@ -18,15 +18,15 @@ const Index = () => {
         <main className="flex-1 p-6 space-y-6">
           {/* Page Header */}
           <div className="flex items-center justify-between">
-            <h1 className="text-2xl font-semibold text-foreground">Dashboard</h1>
+            <h1 className="text-2xl font-semibold text-foreground">Panel de Control</h1>
             <div className="flex items-center gap-2">
               <Button variant="outline" size="sm" className="h-9">
                 <Filter className="w-4 h-4 mr-2" />
-                Filter
+                Filtrar
               </Button>
               <Button variant="outline" size="sm" className="h-9">
                 <Download className="w-4 h-4 mr-2" />
-                Export
+                Exportar
               </Button>
             </div>
           </div>
@@ -36,16 +36,16 @@ const Index = () => {
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-4">
               <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
                 <BarChart3 className="w-4 h-4" />
-                CARBON EMISSIONS ANALYSIS
+                ANÁLISIS DE EMISIONES DE CARBONO
               </CardTitle>
               <div className="flex items-center gap-2">
                 <Button variant="ghost" size="sm" className="h-8 text-xs">
                   <Filter className="w-3 h-3 mr-1" />
-                  Filter
+                  Filtrar
                 </Button>
                 <Button variant="ghost" size="sm" className="h-8 text-xs">
                   <ArrowUpDown className="w-3 h-3 mr-1" />
-                  Sort
+                  Ordenar
                 </Button>
                 <Button variant="ghost" size="icon" className="h-6 w-6">
                   <span className="text-lg">⋯</span>

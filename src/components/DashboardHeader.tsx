@@ -11,7 +11,7 @@ export function DashboardHeader() {
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input
             type="search"
-            placeholder="Search"
+            placeholder="Buscar"
             className="pl-9 bg-background border-border"
           />
           <kbd className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none inline-flex h-5 select-none items-center gap-1 rounded border border-border bg-muted px-1.5 font-mono text-[10px] font-medium text-muted-foreground">
@@ -34,7 +34,7 @@ export function DashboardHeader() {
           </div>
           <div className="text-sm">
             <div className="font-medium">Nexus</div>
-            <div className="text-xs text-muted-foreground">Business</div>
+            <div className="text-xs text-muted-foreground">Empresa</div>
           </div>
         </div>
       </div>

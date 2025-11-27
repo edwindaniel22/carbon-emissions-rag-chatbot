@@ -5,23 +5,23 @@ import { Button } from "@/components/ui/button";
 const alerts = [
   {
     status: "success",
-    title: "Energy Consumption Intensity is within optimal range",
+    title: "La Intensidad de Consumo de Energía está dentro del rango óptimo",
   },
   {
     status: "success",
-    title: "Waste Recycling Rate meets circularity targets",
+    title: "La Tasa de Reciclaje de Residuos cumple con los objetivos de circularidad",
   },
   {
     status: "warning",
-    title: "Scope 2 Emissions are approaching the annual threshold",
+    title: "Las Emisiones de Alcance 2 se están acercando al umbral anual",
   },
   {
     status: "warning",
-    title: "Water Usage per unit of production is slightly above recommended levels",
+    title: "El Uso de Agua por unidad de producción está ligeramente por encima de los niveles recomendados",
   },
   {
     status: "destructive",
-    title: "Scope 3 Emissions from supplier transport exceed target by 35%",
+    title: "Las Emisiones de Alcance 3 del transporte de proveedores superan el objetivo en un 35%",
   },
 ];
 
@@ -37,12 +37,12 @@ export function AlertsCard() {
       <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-4">
         <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
           <BarChart3 className="w-4 h-4" />
-          ALERTS
+          ALERTAS
         </CardTitle>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="sm" className="h-8 text-xs">
             <ArrowUpDown className="w-3 h-3 mr-1" />
-            Sort
+            Ordenar
           </Button>
           <Button variant="ghost" size="icon" className="h-6 w-6">
             <span className="text-lg">⋯</span>

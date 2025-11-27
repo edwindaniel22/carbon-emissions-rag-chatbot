@@ -4,29 +4,29 @@ import impactaLogo from "@/assets/impacta-logo.png";
 
 const navigationItems = [
   {
-    section: "OVERVIEW",
+    section: "RESUMEN",
     items: [
-      { icon: LayoutDashboard, label: "Dashboard", to: "/" },
-      { icon: ClipboardList, label: "Tasks", to: "/tasks" },
-      { icon: Settings, label: "Settings", to: "/settings" },
-      { icon: HelpCircle, label: "Help", to: "/help", badge: "8" },
+      { icon: LayoutDashboard, label: "Panel de Control", to: "/" },
+      { icon: ClipboardList, label: "Tareas", to: "/tasks" },
+      { icon: Settings, label: "Configuración", to: "/settings" },
+      { icon: HelpCircle, label: "Ayuda", to: "/help", badge: "8" },
     ],
   },
   {
-    section: "DATA",
+    section: "DATOS",
     items: [
-      { icon: Building2, label: "Buildings", to: "/buildings" },
-      { icon: Truck, label: "Logistics", to: "/logistics" },
-      { icon: Plane, label: "Trips", to: "/trips" },
-      { icon: BarChart3, label: "Custom Metrics", to: "/metrics" },
+      { icon: Building2, label: "Edificios", to: "/buildings" },
+      { icon: Truck, label: "Logística", to: "/logistics" },
+      { icon: Plane, label: "Viajes", to: "/trips" },
+      { icon: BarChart3, label: "Métricas Personalizadas", to: "/metrics" },
     ],
   },
   {
-    section: "ACTION",
+    section: "ACCIÓN",
     items: [
-      { icon: TrendingDown, label: "Reduction", to: "/reduction" },
-      { icon: Award, label: "Certifications", to: "/certifications" },
-      { icon: Gift, label: "Grants", to: "/grants" },
+      { icon: TrendingDown, label: "Reducción", to: "/reduction" },
+      { icon: Award, label: "Certificaciones", to: "/certifications" },
+      { icon: Gift, label: "Subvenciones", to: "/grants" },
     ],
   },
 ];
@@ -76,7 +76,7 @@ export function DashboardSidebar() {
           </div>
           <div className="flex-1">
             <div className="text-xs font-medium text-sidebar-foreground">GAEL</div>
-            <div className="text-xs text-muted-foreground">Sustainability</div>
+            <div className="text-xs text-muted-foreground">Sostenibilidad</div>
           </div>
         </div>
       </div>
