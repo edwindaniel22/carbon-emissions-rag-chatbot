@@ -150,10 +150,10 @@ export default function ESGCopilot() {
         <main className="flex-1 p-6 overflow-hidden flex flex-col">
           <div className="mb-4">
             <h1 className="text-2xl font-semibold text-foreground mb-2">
-              Copiloto Regulatorio IA
+              Asistente IA
             </h1>
             <p className="text-sm text-muted-foreground">
-              Orientación especializada en regulación ESG (Ley 7/2021, CSRD, Taxonomía UE, GRI Standards)
+              Asistente de propósito general: Regulaciones, Ayudas Económicas, Estrategias de Intervención, Crear Nuevas Iniciativas
             </p>
           </div>
 
@@ -164,18 +164,18 @@ export default function ESGCopilot() {
                   <div className="text-center space-y-3">
                     <Bot className="w-12 h-12 mx-auto text-muted-foreground" />
                     <h3 className="text-lg font-medium text-foreground">
-                      Bienvenido al Copiloto Regulatorio IA
+                      Bienvenido al Asistente IA
                     </h3>
                     <p className="text-sm text-muted-foreground max-w-md">
-                      Pregúntame sobre regulaciones ESG como la Ley 7/2021, CSRD, Taxonomía UE o los Estándares GRI.
-                      Proporcionaré orientación con referencias específicas y listas de acción.
+                      Tu asistente de propósito general para consultas sobre Regulaciones, Ayudas Económicas, 
+                      Estrategias de Intervención y Creación de Nuevas Iniciativas.
                     </p>
                     <div className="pt-4 space-y-2 text-left max-w-md mx-auto">
                       <p className="text-xs font-medium text-muted-foreground">Ejemplos de preguntas:</p>
                       <div className="space-y-1 text-xs text-muted-foreground">
-                        <p>• ¿Qué obligaciones tiene un ayuntamiento en emisiones de Alcance 3 bajo Ley 7/2021?</p>
-                        <p>• ¿Cómo se aplica la CSRD a empresas medianas en España?</p>
-                        <p>• ¿Qué criterios de la Taxonomía UE aplican a proyectos de energía renovable?</p>
+                        <p>• ¿Qué ayudas económicas están disponibles para proyectos de sostenibilidad?</p>
+                        <p>• ¿Cuáles son las estrategias de intervención más efectivas para reducir emisiones?</p>
+                        <p>• ¿Cómo puedo crear una nueva iniciativa de eficiencia energética?</p>
                       </div>
                     </div>
                   </div>
@@ -221,7 +221,7 @@ export default function ESGCopilot() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyPress={handleKeyPress}
-                  placeholder="Escribe tu pregunta sobre regulación ESG..."
+                  placeholder="Escribe tu consulta sobre regulaciones, ayudas, estrategias o iniciativas..."
                   className="min-h-[60px] resize-none"
                   disabled={isLoading}
                 />
