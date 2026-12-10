@@ -1,73 +1,21 @@
-# Welcome to your Lovable project
+# IMPAICTA — ESG Compliance Copilot & Carbon Dashboard
 
-## Project info
+An AI compliance copilot and carbon-emissions dashboard for Spanish and European public-sector and enterprise organizations. Built as an early product demo and shown to investors in late 2025.
 
-**URL**: https://lovable.dev/projects/6a68d36f-2b8f-4363-a7fe-ba54facd8672
+**Live demo:** https://impaicta-carbon.vercel.app
 
-## How can I edit this code?
+## What it does
+- **ESG compliance copilot ("Asistente IA").** A Spanish-first assistant that answers ESG and climate-regulation questions with structured guidance: the relevant obligation, a checklist of next steps, and citations to specific articles. It is grounded in a curated regulatory knowledge base covering Ley 7/2021 (Spain's Climate Change and Energy Transition Act), the EU Corporate Sustainability Reporting Directive (CSRD), the EU Taxonomy, and the GRI Standards, and it adapts to the user's context (municipality or enterprise, and location). When a rule is ambiguous it says so and recommends professional legal review.
+- **Carbon dashboard.** Scope 1, 2 and 3 emissions analysis across categories relevant to Spanish organizations — buildings, logistics, public works, waste management, water, public lighting and travel — with filtering, alerts and export.
 
-There are several ways of editing your application.
+## How the AI works
+Requests run through a Supabase Edge Function (`esg-chat`) that calls Google Gemini 2.5 Flash via the Lovable AI Gateway, with the model key held server-side and never in the client. The assistant is grounded in the curated regulatory knowledge base above, maintained as a structured system prompt that directs the model to cite specific articles, answer in Spanish, return checklists, and flag legal uncertainty. Responses stream to the UI.
 
-**Use Lovable**
+## Stack
+- **Frontend:** Vite, React, TypeScript, shadcn/ui, Tailwind CSS
+- **Backend:** Supabase (data and auth) with a Deno edge function for the chat endpoint
+- **Model:** Google Gemini 2.5 Flash via the Lovable AI Gateway
+- **Hosting:** Vercel
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/6a68d36f-2b8f-4363-a7fe-ba54facd8672) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/6a68d36f-2b8f-4363-a7fe-ba54facd8672) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Status
+A working product prototype, built solo and demoed to investors in late 2025. Not a production service. The Supabase key in this repo is the public publishable (anon) key, protected by row-level security; the model key is held server-side in the edge function.
